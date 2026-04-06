@@ -1,0 +1,30 @@
+# Core big data
+pyspark>=3.4.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=12.0.0          # Parquet support
+
+# Machine learning
+scikit-learn>=1.3.0
+
+# Geospatial
+geopandas>=0.14.0
+shapely>=2.0.0
+folium>=0.15.0
+
+# Visualization
+plotly>=5.17.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Dashboard
+streamlit>=1.28.0
+
+# Jupyter
+notebook>=7.0.0
+ipykernel>=6.25.0
+
+# Utilities
+scipy>=1.11.0
